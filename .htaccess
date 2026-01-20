@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# --- Empresa: /{empresa}/site/... -> /empresas/{empresa}/site/...
+RewriteRule ^([a-zA-Z0-9_-]+)/site/?$ empresas/$1/site/ [L]
+RewriteRule ^([a-zA-Z0-9_-]+)/site/(.*)$ empresas/$1/site/$2 [L]
+
+# --- Empresa: /{empresa}/store/... -> /empresas/{empresa}/store/...
+RewriteRule ^([a-zA-Z0-9_-]+)/store/?$ empresas/$1/store/ [L]
+RewriteRule ^([a-zA-Z0-9_-]+)/store/(.*)$ empresas/$1/store/$2 [L]
